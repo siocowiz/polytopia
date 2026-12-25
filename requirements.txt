@@ -1,0 +1,3 @@
+UnityPy==1.25.4
+etcpak==0.9.15
+Pillow>=10
