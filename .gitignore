@@ -1,0 +1,8 @@
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
+*.bundle
+.venv/
+__pycache__/
